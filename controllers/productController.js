@@ -67,7 +67,7 @@ function binarySearch(inventory, target, key) {
   let left = 0, right = inventory.length - 1;
   while (left <= right) {
     let mid = Math.floor((left + right) / 2);
-    if (inventory[mid][key].toLowerCase() === target.toLowerCase()) return arr[mid];
+    if (inventory[mid][key].toLowerCase() === target.toLowerCase()) return inventory[mid];
     if (inventory[mid][key].toLowerCase() < target.toLowerCase()) left = mid + 1;
     else right = mid - 1;
   }
