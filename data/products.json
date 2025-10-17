@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1760721168246",
+    "name": "Running shoes",
+    "category": "footwear",
+    "price": 89.99,
+    "quantity": 45
+  },
+  {
+    "id": "1760721397570",
+    "name": "Jeans",
+    "category": "Clothing",
+    "price": 68.99,
+    "quantity": 60
+  }
+]
