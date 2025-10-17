@@ -63,12 +63,12 @@ function updateProduct(req, res) {
   res.json({ message: 'Product updated', product });
 }
 
-function binarySearch(arr, target, key) {
+function binarySearch(inventory, target, key) {
   let left = 0, right = inventory.length - 1;
   while (left <= right) {
     let mid = Math.floor((left + right) / 2);
-    if (arr[mid][key].toLowerCase() === target.toLowerCase()) return arr[mid];
-    if (arr[mid][key].toLowerCase() < target.toLowerCase()) left = mid + 1;
+    if (inventory[mid][key].toLowerCase() === target.toLowerCase()) return arr[mid];
+    if (inventory[mid][key].toLowerCase() < target.toLowerCase()) left = mid + 1;
     else right = mid - 1;
   }
   return null;
